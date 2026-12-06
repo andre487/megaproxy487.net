@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<title>The MegaProxy site</title>
+<style>
+    body {
+        font-family: monospace;
+        font-size: 16px;
+        padding: 0 10px;
+        background: #111;
+        color: #f1f1f1;
+    }
+
+    a:link, a:visited {
+        color: #f1f1f1;
+        text-decoration: underline;
+    }
+
+    a:hover {
+        color: #fff;
+        text-decoration: none;
+    }
+
+    a:active {
+        color: red;
+        text-decoration: none;
+    }
+
+    .content {
+        display: flex;
+        gap: 25px;
+    }
+
+    .content__items {
+        margin: 0;
+        padding: 0;
+    }
+
+    .content__items li + li {
+        margin-top: 15px;
+    }
+</style>
+<h1>MegaProxy</h1>
+<main class="content">
+    <div class="content__col">
+        <img src="icon.svg" alt="MegaProxy" width="200" height="200">
+    </div>
+    <div class="content__col">
+        <ul class="content__items">
+            <li><a target="_blank" href="https://github.com/andre487/AndroidMegaProxy">Android client</a></li>
+            <li><a target="_blank" href="https://github.com/andre487/WindowsMegaProxy">Windows client</a></li>
+            <li><a target="_blank" href="https://github.com/andre487/BrowserMegaProxy">Browser extension</a></li>
+            <li><a target="_blank" href="https://github.com/andre487/MegaProxyTools">CLI client tools</a></li>
+            <li><a target="_blank" href="https://github.com/andre487/MegaProxyServer">HTTPS proxy server configuration tools</a></li>
+            <li><a target="_blank" href="https://github.com/andre487/MegaTgProxyServer">Telegram proxy configuration tools</a></li>
+        </ul>
+    </div>
+</main>
